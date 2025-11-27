@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Calcular Distância</title>
+</head>
+<body>
+<h2>Calcular Distância entre Endereços</h2>
+
+<form method="post" action="/calcular" th:object="${consulta}">
+    Origem: <input type="text" th:field="*{origem}" /><br><br>
+    Destino: <input type="text" th:field="*{destino}" /><br><br>
+    <button type="submit">Calcular</button>
+</form>
+
+</body>
+</html>

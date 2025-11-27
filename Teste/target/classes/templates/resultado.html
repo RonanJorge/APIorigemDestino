@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Resultado</title>
+</head>
+<body>
+
+<h2>Resultado</h2>
+
+<p>Origem: <span th:text="${resultado.origem}"></span></p>
+<p>Destino: <span th:text="${resultado.destino}"></span></p>
+<p>Distância aproximada: <b th:text="${#numbers.formatDecimal(resultado.distanciaKm,1,2)}"></b> km</p>
+
+<a href="/">Nova consulta</a>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+com\example\Teste\controller\ConsultaController.class
+com\example\Teste\TesteApplication.class
+com\example\Teste\service\DistanciaService.class
+com\example\Teste\repository\ConsultaRepository.class
+com\example\Teste\model\Consulta.class
